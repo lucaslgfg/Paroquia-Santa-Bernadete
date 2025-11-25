@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Paróquia — Santa Bernadete (Exemplo)</title>
+  <link rel="stylesheet" href="css-bernadete.css">
+</head>
+<body>
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="topo">
+    <div class="topo-left">
+      <!-- Bola de logo (coloque sua imagem em Imagens/logo-paroquia.png) -->
+      <div class="titulo">
+        <h1>Paróquia Santa Bernadete</h1>
+        <p class="subtitulo">Comunidade de fé, serviço e comunhão</p>
+      </div>
+    </div>
+
+    <nav class="menu-principal" aria-label="Menu principal">
+      <button onclick="mostrarPagina('inicio')">Início</button>
+
+      <div class="menu-dropdown">
+        <button class="dropbtn">Paróquia ▾</button>
+        <div class="dropdown-content">
+          <button onclick="mostrarPagina('paróquia')">História</button>
+          <button onclick="mostrarCapela('capela-sao-José')">Capelas ▸ São José</button>
+          <button onclick="mostrarCapela('capela-Divina Misericordia')">Capelas ▸ Divina Misericordia</button>
+          <button onclick="mostrarCapela('capela-Nossa senhora das Lagrimas')">Capelas ▸ Nossa senhora das Lagrimas</button>
+          <button onclick="mostrarCapela('capela-Santa Dulce dos Podres')">Capelas ▸ Santa Dulce dos Podres</button>
+          <button onclick="mostrarCapela('capela-Nossa senhora Aparecida e São Carlo Acutis')">Capelas ▸ Nossa senhora Aparecida e São Carlo Acutis</button>
+          <button onclick="mostrarCapela('capela-Mãe Rainha')">Capelas ▸ Mãe Rainha</button>
+        </div>
+      </div>
+
+      <button onclick="mostrarPagina('missas')">Missas</button>
+      <button onclick="mostrarPagina('eventos')">Eventos</button>
+      <button onclick="mostrarPagina('pastorais')">Pastorais</button>
+      <button class="btn-contato" onclick="mostrarPagina('contato')">Contato</button>
+    </nav>
+  </header>
+
+  <!-- ========== CONTEÚDO PRINCIPAL (SEÇÕES) ========== -->
+  <main>
+    <!-- ==================== INÍCIO ==================== -->
+    <section id="inicio" class="pagina ativa">
+      <div class="banner">
+        <div class="banner-texto">
+          <h2>Bem-vindo à Paróquia Santa Bernadete</h2>
+          <p>Comunidade viva, acolhedora e atuante — confira horários, eventos e formas de participação.</p>
+          <div class="banner-actions">
+            <button onclick="mostrarPagina('missas')">Ver Horários das Missas</button>
+            <button onclick="mostrarPagina('eventos')">Próximos Eventos</button>
+          </div>
+        </div>
+        <div class="banner-imagem">
+          <img src="1f7e4220-5267-40f3-a66e-462548d2efe6.jpg" alt="Igreja — banner">
+        </div>
+      </div>
+
+      <div class="grid-inicio">
+        <!-- Horário das Missas -->
+        <article class="card">
+          <h3>Horários das Missas</h3>
+          <ul>
+            <li><strong>Capela São José:</strong> Aos domingos às 07:00 da manhã</li>
+            <li><strong>Capela Divina Misericordia:</strong> Terças e Quintas às 19:30, Domingos às 08:30</li>
+            <li><strong>Paróquia Santa Bernadete:</strong> Aos domingos às 10:00 da manhã</li>
+            <li><strong>Capela Nossa Senhora das Lagrimas:</strong> Às 12:00h (após a missa haverá almoço)</li>
+            <li><strong>Capela Nossa Senhora Aparecida e São Carlo Acutis:</strong> Às 17:00h</li>
+            <li><strong>Capela Mãe Rainha:</strong> Às 19:00h</li>
+            <li><strong>Capela Santa Dulce dos Pobres:</strong> Aos sábados às 18:30h (Quinta-feira de Adoração)</li>
+          </ul>
+          <p><a href="#" onclick="mostrarPagina('missas')">Ver detalhes e missas votivas →</a></p>
+        </article>
+
+        <!-- Próximos eventos -->
+        <article class="card">
+          <h3>Próximos Eventos</h3>
+          <ul class="lista-eventos">
+            <li><strong>17/11/2025</strong> — Encontro de Jovens (18:30) — Igreja Matriz</li>
+            <li><strong>23/11/2025</strong> — Retiro de Casais — Paróquia Santa Bernadete</li>
+            <li><strong>01/12/2025</strong> — Festa de Nossa Senhora — Procissão 17:00</li>
+          </ul>
+          <p><a href="#" onclick="mostrarPagina('eventos')">Ver agenda completa →</a></p>
+        </article>
+
+        <!-- Dízimo + PIX + QR -->
+        <article class="card destaque-azul">
+          <h3>Dízimo / Doações</h3>
+          <p>Ajude a manter as atividades pastorais e sociais. Doe via PIX:</p>
+          <p class="pix">PIX: (61) 99675-7340 (CNPJ da Paróquia)</p>
+          <div class="qr-e-download">
+            <img src="D:\Paroquia santa bernadete\301e2c96-c12e-4e2a-914e-0f3a9d5ecbae.jpg" alt="QRCode PIX" class="qr">
+            <div>
+              <p><a href="https://arqbrasilia.com.br/o-povo-de-deus-2/" download>Download: Folheto "O Povo de Deus" (PDF)</a></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pedidos de oração -->
+        <article class="card">
+          <h3>Pedidos de Oração</h3>
+          <p>Envie seu pedido de oração — nossa comunidade reza por você.</p>
+         <section id="oracao">
+  <h2>Pedido de Oração</h2>
+
+  <!-- FORMULÁRIO NOVO -->
+ <section class="oracao-container">
+  <h2>Pedido de Oração</h2>
+
+  <form action="https://api.web3forms.com/submit" method="POST" class="form-oracao">
+
+    <input type="hidden" name="access_key" value="97f97ea0-7b27-4014-8b85-14a36f92c91f">
+    <input type="hidden" name="reply_to" value="pedidosdeoracao2026@gmail.com">
+    <input type="hidden" name="subject" value="Novo Pedido de Oração Recebido">
+
+    <label for="nome">Seu Nome</label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+    <label for="mensagem">Seu Pedido de Oração</label>
+    <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui sua intenção" required></textarea>
+
+    <button type="submit">Enviar Pedido</button>
+  </form>
+</section>
+
+</section>
+
+        </article>
+
+        <!-- Últimas postagens (YouTube / Instagram em bloco) -->
+        <article class="card">
+          <h3>Últimas postagens</h3>
+          <div class="media-grid">
+            <div class="media-item">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/cGqZ5psY5MU?si=cmyvfG1D3NP96Wa3" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+              <p>Vídeo: Celebração dominical — resumo</p>
+            </div>
+            <div class="media-item">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Ver Instagram da Paróquia →</a>
+              <p>Últimas imagens e stories</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== HORÁRIOS DAS MISSAS ==================== -->
+    <section id="horarios-missas" class="pagina" style="display:none;">
+      <h2>⛪ Horários das Missas</h2>
+      <ul>
+        <li><strong>Domingo:</strong> 07h30 e 19h00</li>
+        <li><strong>Segunda-feira:</strong> 19h00 (Missa votiva ao Espírito Santo)</li>
+        <li><strong>Quarta-feira:</strong> 19h00 (Missa e Novena de Nossa Senhora do Perpétuo Socorro)</li>
+        <li><strong>Sexta-feira:</strong> 19h00 (Missa da Misericórdia)</li>
+        <li><strong>Sábado:</strong> 17h00 (Missa na Capela São José)</li>
+      </ul>
+    </section>
+
+    <!-- ==================== MISSAS ==================== -->
+<section id="missas" class="pagina" style="display:none;">
+  <h2>Missas — horários e votivas</h2>
+
+  <article class="card">
+    <h3>Paróquia Santa Bernadete</h3>
+    <ul>
+      <li>Domingos: 10:00h</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela São José</h3>
+    <ul>
+      <li>Aos domingos às 07:00h</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela Divina Misericórdia</h3>
+    <ul>
+      <li>Terças e Quintas às 19:30h</li>
+      <li>Domingos às 08:30h</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela Nossa Senhora das Lágrimas</h3>
+    <ul>
+      <li>Às 12:00h (Após a Missa haverá almoço)</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela Nossa Senhora Aparecida e São Carlo Acutis</h3>
+    <ul>
+      <li>Às 17:00h</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela Mãe Rainha</h3>
+    <ul>
+      <li>Às 19:00h</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Capela Santa Dulce dos Pobres</h3>
+    <ul>
+      <li>Sábados às 18:30h (Quinta-feira de Adoração)</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3>Missas Votivas</h3>
+    <p>Missas pela cura, agradecimento, famílias, fiéis defuntos — informe sua intenção na secretaria.</p>
+  </article>
+</section>
+
+
+    <!-- ==================== PARÓQUIA + CAPELAS ==================== -->
+    <section id="paróquia" class="pagina" style="display:none;">
+      <h2>Paróquia — História & Estrutura</h2>
+      <article class="card">
+        <h3>Nossa História</h3>
+        <img src="Imagens/historia-igreja.jpg" alt="Foto histórica" class="miniatura">
+        <p>Fundada em 1950, a Paróquia Nossa Senhora do Caramelo acolhe milhares de fiéis...</p>
+      </article>
+
+      <article class="card">
+        <h3>Localização</h3>
+        <p>Rua Principal-Cana do Reino — Vicente-Pires</p>
+        <div class="mapa-frame">
+          <img src="Imagens/mapa-exemplo.png" alt="Mapa (substitua pelo iframe do Google Maps)">
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Biografia do Pároco</h3>
+        <div class="bio-grid">
+          <img src="Imagens/padre.jpg" alt="Foto padre" class="bio-foto">
+          <div>
+            <h4>Pe. José da Silva</h4>
+            <p>Ordenado em 2005, formado em Teologia..., atua em pastoral social e litúrgica.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Diácono e Padres Anteriores</h3>
+        <p>Biografia do diácono: Diác. Antônio — atuação em catequese e projetos sociais.</p>
+        <p>Padres anteriores: Pe. Manuel (1990–2000), Pe. Carlos (2000–2015)...</p>
+      </article>
+
+      <article class="card">
+        <h3>Capelas</h3>
+        <ul class="lista-capelas">
+          <li><button onclick="mostrarPagina('paróquia')">História</button></li>
+          <li><button onclick="mostrarCapela('capela-sao-José')">Capelas ▸ São José</button></li>
+          <li><button onclick="mostrarCapela('capela-Divina Misericordia')">Capelas ▸ Divina Misericordia</button></li>
+          <li><button onclick="mostrarCapela('capela-Nossa senhora das Lagrimas')">Capelas ▸ Nossa senhora das Lagrimas</button></li>
+          <li><button onclick="mostrarCapela('capela-Santa Dulce dos Podres')">Capelas ▸ Santa Dulce dos Podres</button></li>
+          <li><button onclick="mostrarCapela('capela-Nossa senhora Aparecida e São Carlo Acutis')">Capelas ▸ Nossa senhora Aparecida e São Carlo Acutis</button></li>
+          <li><button onclick="mostrarCapela('capela-Mãe Rainha')">Capelas ▸ Mãe Rainha</button></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ==================== CAPELAS DETALHE ==================== -->
+    <!-- Capela São José -->
+    <section id="capela-sao-José" class="capela" style="display: none;">
+      <h2>Capela São José</h2>
+      <img src="976059ce-906b-4804-b084-e0e0cc821163.jpg" alt="Capela São José" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>A Capela São José é dedicada ao patrono da Igreja e exemplo de fé, humildade e trabalho. Foi construída pela comunidade local em 1992 e hoje é um ponto de oração e devoção familiar.</p>
+      <p><strong>Endereço:</strong> Rua São José, nº 123 — Bairro Esperança</p>
+      <p><strong>Missas:</strong> Aos domingos às 07:00 da manhã</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- Capela Divina Misericórdia -->
+    <section id="capela-Divina Misericordia" class="capela" style="display: none;">
+      <h2>Capela Divina Misericórdia</h2>
+      <img src="d328c8bc-1cda-49e1-b6d3-bffcd01c8b4a.jpg" alt="Capela Divina Misericórdia" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>Fundada em 2005, a Capela Divina Misericórdia é um espaço de fé e adoração dedicado à mensagem revelada a Santa Faustina Kowalska.</p>
+      <p><strong>Endereço:</strong> Avenida da Paz, nº 87 — Centro</p>
+      <p><strong>Missas:</strong> Terças e Quintas às 19:30, Domingos às 08:30</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- Capela Nossa Senhora das Lágrimas -->
+    <section id="capela-Nossa senhora das Lagrimas" class="capela" style="display: none;">
+      <h2>Capela Nossa Senhora das Lágrimas</h2>
+      <img src="2d4a633a-6674-4144-8c85-26231468ef60.jpg" alt="Capela Nossa Senhora das Lágrimas" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>Construída pela comunidade do bairro Jardim das Flores, dedicada à Nossa Senhora das Lágrimas.</p>
+      <p><strong>Endereço:</strong> Rua das Rosas, nº 245 — Jardim das Flores</p>
+      <p><strong>Missas:</strong> Às 12:00h (após a missa haverá almoço)</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- Capela Santa Dulce dos Pobres -->
+    <section id="capela-Santa Dulce dos Podres" class="capela" style="display: none;">
+      <h2>Capela Santa Dulce dos Pobres</h2>
+      <img src="61be05f9-2359-434a-b1a1-067816b513f2.jpg" alt="Capela Santa Dulce dos Pobres" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>Dedicada à primeira santa brasileira, esta capela é um espaço de acolhida, fé e solidariedade com os mais necessitados.</p>
+      <p><strong>Endereço:</strong> Rua das Oliveiras, nº 301 — Bairro Novo Horizonte</p>
+      <p><strong>Missas:</strong>  sábados às 18:30h (Quinta-feira de Adoração)</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- Capela Nossa Senhora Aparecida e São Carlo Acutis -->
+    <section id="capela-Nossa senhora Aparecida e São Carlo Acutis" class="capela" style="display: none;">
+      <h2>Capela Nossa Senhora Aparecida e São Carlo Acutis</h2>
+      <img src="E:\Paroquia santa bernadete\5046ee11-d34d-4c98-8afa-5d2596949760.jpg" alt="Capela Nossa Senhora Aparecida e São Carlo Acutis" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>Dedicação à padroeira do Brasil e ao beato Carlo Acutis, voltado à juventude.</p>
+      <p><strong>Endereço:</strong> Rua da Juventude, nº 400 — Bairro Central</p>
+      <p><strong>Missas:</strong> Domingos as 17:00h</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- Capela Mãe Rainha -->
+    <section id="capela-Mãe Rainha" class="capela" style="display: none;">
+      <h2>Capela Mãe Rainha</h2>
+      <img src="E:\Paroquia santa bernadete\9ef8e065-67fa-4d12-b6a9-cccb4f665ece.jpg" alt="Capela Mãe Rainha" style="width:100%;max-width:200px;border-radius:10px;">
+      <p>Dedicada à Mãe, Rainha e Vencedora Três Vezes Admirável de Schoenstatt.</p>
+      <p><strong>Endereço:</strong> Rua das Palmeiras, nº 99 — Bairro Bela Vista</p>
+      <p><strong>Missas:</strong> Domingos ás 19:00h</p>
+      <button onclick="mostrarPagina('paróquia')">Voltar à Paróquia Santa Bernadete</button>
+    </section>
+
+    <!-- ==================== EVENTOS ==================== -->
+    <section id="eventos" class="pagina" style="display:none;">
+      <h2>Eventos da Paróquia</h2>
+      <ul>
+        <li>17/11/2025 — Encontro de Jovens — Igreja Matriz (18:30)</li>
+        <li>23/11/2025 — Retiro de Casais — Paróquia Santa Bernadete</li>
+        <li>01/12/2025 — Festa de Nossa Senhora — Procissão 17:00</li>
+      </ul>
+    </section>
+
+    <!-- ==================== PASTORAIS ==================== -->
+    <section id="pastorais" class="pagina" style="display:none;">
+      <h2>Pastorais</h2>
+      <ul>
+        <li>P. Catequese</li>
+        <li>P. Liturgia</li>
+        <li>P. Jovens </li>
+        <li>P. Cerimoniario</li>
+        <li>P. Guardiã</li>
+        <li>P. Coroinha</li>
+        <li>P. Acolhida</li>
+        <li>P. Eventos</li>
+      </ul>
+    </section>
+
+    <!-- ==================== CONTATO ==================== -->
+    <section id="contato" class="pagina" style="display:none;">
+      <h2>Contato</h2>
+      <form id="contatoForm">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="mensagem" placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p>Endereço: Rua Principal-Cana do Reino — Vicente-Pires</p>
+      <p>Telefone: (61) 99675-7340 | Email: paroquia@email.com</p>
+    </section>
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+ <footer class="rodape">
+  <div>
+    <p><strong>Paróquia Santa Bernadete</strong></p>
+    <p>Rua Principal-Cana do Reino — Vicente-Pires</p>
+    <p>Telefone / WhatsApp: (61) 99675-7340</p>
+  </div>
+  <div class="rodape-redes">
+    <a href="https://www.instagram.com/" target="_blank">
+      <img src="E:\Paroquia santa bernadete\download.jpeg" alt="@PSantaBernadete" class="icon-rodape">
+    </a>
+    <a href="https://www.youtube.com/@PSantaBernadete" target="_blank">
+      <img src="E:\Paroquia santa bernadete\download.png" alt="@PSantaBernadete" class="icon-rodape">
+    </a>
+    <a href="https://www.facebook.com/" target="_blank">
+      <img src="E:\Paroquia santa bernadete\download (1).jpeg" alt="@PSantaBernadete" class="icon-rodape">
+    </a>
+  </div>
+  <p class="copyright">© 2025 Seu Site. Todos os direitos reservados.</p>
+
+
+  <p class="copyright">© 2025 Paróquia Santa Bernadete — Rua Principal-Cana do Reino.</p>
+</footer>
+
+  <script>
+    function mostrarPagina(id) {
+      const paginas = document.querySelectorAll('.pagina');
+      const capelas = document.querySelectorAll('.capela');
+      paginas.forEach(p => p.style.display = 'none');
+      capelas.forEach(c => c.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+
+    function mostrarCapela(id) {
+      const paginas = document.querySelectorAll('.pagina');
+      const capelas = document.querySelectorAll('.capela');
+      paginas.forEach(p => p.style.display = 'none');
+      capelas.forEach(c => c.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+</body>
+</html>

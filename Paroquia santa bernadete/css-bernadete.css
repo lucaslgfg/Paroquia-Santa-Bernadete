@@ -1,0 +1,675 @@
+/* ===========================
+   RESET & CONFIGURAÇÕES GERAIS
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+  transition: background 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: #007BFF;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #ff6b35;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+header.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(90deg,#004080,#0066cc);
+  color: #fff;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header .topo-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-bola {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 3px solid #fff;
+  transition: transform 0.3s ease;
+}
+
+.logo-bola:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header .subtitulo {
+  font-size: 0.9rem;
+  color: #cce0ff;
+}
+
+nav.menu-principal {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav button,
+nav .dropbtn {
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav button:hover,
+nav .dropbtn:hover {
+  background: #ff6b35;
+  transform: scale(1.05);
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 200px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  z-index: 10;
+  border-radius: 8px;
+  overflow: hidden;
+  animation: fadeInDropdown 0.4s ease;
+}
+
+.menu-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content button {
+  width: 100%;
+  text-align: left;
+  padding: 0.6rem 1rem;
+  background: #f1f1f1;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content button:hover {
+  background: #ff6b35;
+  color: #fff;
+}
+
+/* ===========================
+   BANNER PRINCIPAL
+=========================== */
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right,#cce0ff,#99ccff);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 3rem;
+  gap: 2rem;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.banner-texto {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.banner-texto h2 {
+  font-size: 2.8rem;
+  color: #004080;
+  font-weight: 700;
+  animation: slideInLeft 1s ease;
+}
+
+.banner-texto p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.banner-actions button {
+  background-color: #004080;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin-right: 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.banner-actions button:hover {
+  background: #ff6b35;
+  transform: scale(1.05);
+}
+
+.banner-imagem {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+.banner-imagem img {
+  width: 40%;
+  max-width: 400px;
+  border-radius: 30px;
+  transition: transform 0.5s ease;
+}
+
+.banner-imagem img:hover {
+  transform: scale(1.05);
+}
+
+
+/* ===========================
+   GRID DE CARDS
+=========================== */
+.grid-inicio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: #004080;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.card ul li {
+  margin-bottom: 0.7rem;
+}
+
+.destaque-azul {
+  background-color: #004080;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.destaque-azul a {
+  color: #fff;
+  font-weight: bold;
+}
+
+.destaque-azul a:hover {
+  color: #ffeb3b;
+  text-decoration: underline;
+}
+
+#pastorais li {
+  list-style: none;
+  background: linear-gradient(145deg, #ffffff, #f7f9fc);
+  border-radius: 20px;
+  padding: 25px 20px;
+  width: 220px;
+  min-height: 160px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: #2c3e50;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.5s ease, box-shadow 0.5s ease, background 0.5s ease, color 0.5s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  animation: float 3s ease-in-out infinite;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Mensagem dentro do card */
+#pastorais li .mensagem {
+  font-weight: 400;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #555;
+  transition: color 0.5s ease;
+}
+
+/* Hover do card */
+#pastorais li:hover {
+  transform: translateY(-15px) rotateZ(-1deg) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(145deg, #ff6b35, #ff8c60);
+  color: #fff;
+}
+
+/* Mensagem muda de cor no hover */
+#pastorais li:hover .mensagem {
+  color: #fff;
+}
+
+/* Ícone decorativo */
+#pastorais li::before {
+  content: '✝';
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+  color: #ff6b35;
+  transition: color 0.5s ease, transform 0.5s ease;
+  animation: swing 3s ease-in-out infinite;
+}
+
+/* Alteração do ícone no hover */
+#pastorais li:hover::before {
+  color: #fff;
+  transform: rotate(20deg);
+}
+
+/* Animação de leve flutuação do card */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Animação do ícone balançando */
+@keyframes swing {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  75% { transform: rotate(-10deg); }
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+  #pastorais {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  #pastorais li {
+    width: 85%;
+  }
+}
+
+
+/* ===========================
+   FORMULÁRIOS
+=========================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+form input,
+form textarea {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #004080;
+  box-shadow: 0 0 10px rgba(44,107,237,0.2);
+  outline: none;
+}
+
+form button {
+  background-color: #004080;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: #ff6b35;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   CAPELAS
+=========================== */
+.capela {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+}
+
+.capela:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.capela img {
+  margin-bottom: 2rem;
+  border-radius: 15px;
+  transition: transform 0.5s ease;
+}
+
+.capela img:hover {
+  transform: scale(1.05);
+}
+
+.capela button {
+  background: #004080;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.capela button:hover {
+  background: #ff6b35;
+  transform: scale(1.05);
+}
+
+/* Imagem da Paróquia */
+#paróquia .miniatura {
+  width: 80%;        /* reduz um pouco em relação ao tamanho total */
+  max-width: 500px;  /* limite máximo da imagem */
+  border-radius: 15px;
+  display: block;
+  margin: 1rem auto; /* centraliza a imagem */
+  transition: transform 0.5s ease;
+}
+
+#paróquia .miniatura:hover {
+  transform: scale(1.03);
+}
+
+/* ===========================
+   CONTATO
+=========================== */
+.contato-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.contato-form,
+.contato-info {
+  flex: 1 1 450px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.contato-form:hover,
+.contato-info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.contato-form h2,
+.contato-info h3 {
+  color: #004080;
+  margin-bottom: 1rem;
+}
+
+.contato-form input,
+.contato-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.contato-form button {
+  width: 100%;
+  background: #004080;
+  color: #fff;
+}
+
+.contato-form button:hover {
+  background: #ff6b35;
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+footer.rodape {
+  background: linear-gradient(90deg,#004080,#0066cc);
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+footer.rodape a {
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+footer.rodape a:hover {
+  color: #ffeb3b;
+}
+
+footer.rodape .rodape-redes {
+  display: flex;
+  gap: 1rem;
+}
+
+.icon-rodape {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.icon-rodape:hover {
+  transform: scale(1.2);
+}
+
+/* ===========================
+   MEDIA GRID
+=========================== */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1rem;
+}
+
+.media-item iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 15px;
+  transition: transform 0.5s ease;
+}
+
+.media-item iframe:hover {
+  transform: scale(1.03);
+}
+
+/* ===========================
+   ANIMAÇÕES
+=========================== */
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from {opacity:0; transform: translateY(30px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes slideInLeft {
+  from {opacity:0; transform: translateX(-50px);}
+  to {opacity:1; transform: translateX(0);}
+}
+
+@keyframes slideInRight {
+  from {opacity:0; transform: translateX(50px);}
+  to {opacity:1; transform: translateX(0);}
+}
+
+@keyframes fadeInDropdown {
+  from {opacity:0; transform: translateY(-10px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-imagem img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contato-container {
+    flex-direction: column;
+  }
+}
+/*============================
+pedidos de oracao */
+
+.oracao-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+  font-family: Arial, sans-serif;
+}
+
+.oracao-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.form-oracao {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-oracao label {
+  font-weight: bold;
+  color: #333;
+}
+
+.form-oracao input,
+.form-oracao textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-oracao input:focus,
+.form-oracao textarea:focus {
+  border-color: #3c7cff;
+  box-shadow: 0 0 5px rgba(60,124,255,0.5);
+}
+
+.form-oracao textarea {
+  height: 130px;
+  resize: none;
+}
+
+.form-oracao button {
+  padding: 12px;
+  font-size: 16px;
+  background: #005eff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-oracao button:hover {
+  background: #0041b3;
+}
